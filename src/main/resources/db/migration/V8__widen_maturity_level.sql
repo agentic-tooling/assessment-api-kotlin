@@ -1,0 +1,1 @@
+ALTER TABLE scores ALTER COLUMN maturity_level TYPE VARCHAR(100);

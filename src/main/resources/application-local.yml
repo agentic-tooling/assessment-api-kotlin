@@ -1,0 +1,17 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/amm
+    username: amm
+    password: amm
+
+  flyway:
+    enabled: true
+
+app:
+  jwt:
+    secret: localDevSecretKeyThatIsAtLeast256BitsLongForHmacSha256Algorithm!!
+
+logging:
+  level:
+    com.agentictooling.amm: DEBUG
+    org.springframework.security: DEBUG
