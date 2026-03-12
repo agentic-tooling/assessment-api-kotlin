@@ -10,7 +10,7 @@ INSERT INTO users (id, email, password_hash, roles)
 VALUES (
     'a0000000-0000-0000-0000-000000000001',
     'admin@amm.dev',
-    '$2a$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy',
+    '$2b$10$gYciMzCmk88O6oH2iLoQI.w4sbLYQnmehy40sivSacQjTsKitqYJm',
     '{ADMIN,USER}'
 );
 
@@ -69,7 +69,7 @@ INSERT INTO dimensions (id, name, slug, description, sort_order) VALUES
 
 INSERT INTO questions (id, dimension_id, text, weight, choices, sort_order) VALUES
 (
-    'q0000000-0000-0000-0001-000000000001',
+    'e0000000-0000-0000-0001-000000000001',
     'd0000000-0000-0000-0000-000000000001',
     'What agentic coding tools are currently adopted in your development workflow?',
     1.50,
@@ -83,7 +83,7 @@ INSERT INTO questions (id, dimension_id, text, weight, choices, sort_order) VALU
     1
 ),
 (
-    'q0000000-0000-0000-0001-000000000002',
+    'e0000000-0000-0000-0001-000000000002',
     'd0000000-0000-0000-0000-000000000001',
     'How are agent configurations and instructions managed across your team?',
     1.00,
@@ -97,7 +97,7 @@ INSERT INTO questions (id, dimension_id, text, weight, choices, sort_order) VALU
     2
 ),
 (
-    'q0000000-0000-0000-0001-000000000003',
+    'e0000000-0000-0000-0001-000000000003',
     'd0000000-0000-0000-0000-000000000001',
     'How is your development environment set up to support agentic workflows?',
     1.00,
@@ -111,7 +111,7 @@ INSERT INTO questions (id, dimension_id, text, weight, choices, sort_order) VALU
     3
 ),
 (
-    'q0000000-0000-0000-0001-000000000004',
+    'e0000000-0000-0000-0001-000000000004',
     'd0000000-0000-0000-0000-000000000001',
     'How do agents access and leverage codebase context in your workflow?',
     1.50,
@@ -129,7 +129,7 @@ INSERT INTO questions (id, dimension_id, text, weight, choices, sort_order) VALU
 
 INSERT INTO questions (id, dimension_id, text, weight, choices, sort_order) VALUES
 (
-    'q0000000-0000-0000-0002-000000000001',
+    'e0000000-0000-0000-0002-000000000001',
     'd0000000-0000-0000-0000-000000000002',
     'What level of autonomy do your AI agents have in code generation tasks?',
     2.00,
@@ -143,7 +143,7 @@ INSERT INTO questions (id, dimension_id, text, weight, choices, sort_order) VALU
     1
 ),
 (
-    'q0000000-0000-0000-0002-000000000002',
+    'e0000000-0000-0000-0002-000000000002',
     'd0000000-0000-0000-0000-000000000002',
     'How do agents handle multi-step tasks that require planning and execution?',
     1.50,
@@ -157,7 +157,7 @@ INSERT INTO questions (id, dimension_id, text, weight, choices, sort_order) VALU
     2
 ),
 (
-    'q0000000-0000-0000-0002-000000000003',
+    'e0000000-0000-0000-0002-000000000003',
     'd0000000-0000-0000-0000-000000000002',
     'How do agents interact with external tools and services (e.g., git, APIs, databases)?',
     1.00,
@@ -175,7 +175,7 @@ INSERT INTO questions (id, dimension_id, text, weight, choices, sort_order) VALU
 
 INSERT INTO questions (id, dimension_id, text, weight, choices, sort_order) VALUES
 (
-    'q0000000-0000-0000-0003-000000000001',
+    'e0000000-0000-0000-0003-000000000001',
     'd0000000-0000-0000-0000-000000000003',
     'At what point do humans review agent-generated code changes?',
     2.00,
@@ -189,7 +189,7 @@ INSERT INTO questions (id, dimension_id, text, weight, choices, sort_order) VALU
     1
 ),
 (
-    'q0000000-0000-0000-0003-000000000002',
+    'e0000000-0000-0000-0003-000000000002',
     'd0000000-0000-0000-0000-000000000003',
     'How are guardrails and safety boundaries defined for agent actions?',
     1.50,
@@ -203,7 +203,7 @@ INSERT INTO questions (id, dimension_id, text, weight, choices, sort_order) VALU
     2
 ),
 (
-    'q0000000-0000-0000-0003-000000000003',
+    'e0000000-0000-0000-0003-000000000003',
     'd0000000-0000-0000-0000-000000000003',
     'How does your team handle agent errors or unexpected behavior?',
     1.00,
@@ -217,7 +217,7 @@ INSERT INTO questions (id, dimension_id, text, weight, choices, sort_order) VALU
     3
 ),
 (
-    'q0000000-0000-0000-0003-000000000004',
+    'e0000000-0000-0000-0003-000000000004',
     'd0000000-0000-0000-0000-000000000003',
     'How is institutional knowledge and feedback captured from human reviews of agent work?',
     1.00,
@@ -235,7 +235,7 @@ INSERT INTO questions (id, dimension_id, text, weight, choices, sort_order) VALU
 
 INSERT INTO questions (id, dimension_id, text, weight, choices, sort_order) VALUES
 (
-    'q0000000-0000-0000-0004-000000000001',
+    'e0000000-0000-0000-0004-000000000001',
     'd0000000-0000-0000-0000-000000000004',
     'How are tasks decomposed and assigned to agents?',
     1.50,
@@ -249,7 +249,7 @@ INSERT INTO questions (id, dimension_id, text, weight, choices, sort_order) VALU
     1
 ),
 (
-    'q0000000-0000-0000-0004-000000000002',
+    'e0000000-0000-0000-0004-000000000002',
     'd0000000-0000-0000-0000-000000000004',
     'How do multiple agents coordinate when working on related tasks?',
     1.50,
@@ -263,7 +263,7 @@ INSERT INTO questions (id, dimension_id, text, weight, choices, sort_order) VALU
     2
 ),
 (
-    'q0000000-0000-0000-0004-000000000003',
+    'e0000000-0000-0000-0004-000000000003',
     'd0000000-0000-0000-0000-000000000004',
     'How are agent specializations and roles defined in your workflow?',
     1.00,
@@ -281,7 +281,7 @@ INSERT INTO questions (id, dimension_id, text, weight, choices, sort_order) VALU
 
 INSERT INTO questions (id, dimension_id, text, weight, choices, sort_order) VALUES
 (
-    'q0000000-0000-0000-0005-000000000001',
+    'e0000000-0000-0000-0005-000000000001',
     'd0000000-0000-0000-0000-000000000005',
     'How is agent-generated code tested before integration?',
     2.00,
@@ -295,7 +295,7 @@ INSERT INTO questions (id, dimension_id, text, weight, choices, sort_order) VALU
     1
 ),
 (
-    'q0000000-0000-0000-0005-000000000002',
+    'e0000000-0000-0000-0005-000000000002',
     'd0000000-0000-0000-0000-000000000005',
     'How are agent-generated pull requests reviewed?',
     1.50,
@@ -309,7 +309,7 @@ INSERT INTO questions (id, dimension_id, text, weight, choices, sort_order) VALU
     2
 ),
 (
-    'q0000000-0000-0000-0005-000000000003',
+    'e0000000-0000-0000-0005-000000000003',
     'd0000000-0000-0000-0000-000000000005',
     'How do you ensure consistency and standards compliance in agent-generated code?',
     1.00,
@@ -323,7 +323,7 @@ INSERT INTO questions (id, dimension_id, text, weight, choices, sort_order) VALU
     3
 ),
 (
-    'q0000000-0000-0000-0005-000000000004',
+    'e0000000-0000-0000-0005-000000000004',
     'd0000000-0000-0000-0000-000000000005',
     'How is technical debt from agent-generated code managed?',
     1.00,
@@ -341,7 +341,7 @@ INSERT INTO questions (id, dimension_id, text, weight, choices, sort_order) VALU
 
 INSERT INTO questions (id, dimension_id, text, weight, choices, sort_order) VALUES
 (
-    'q0000000-0000-0000-0006-000000000001',
+    'e0000000-0000-0000-0006-000000000001',
     'd0000000-0000-0000-0000-000000000006',
     'How do you track the usage and impact of agentic tools in your workflow?',
     1.50,
@@ -355,7 +355,7 @@ INSERT INTO questions (id, dimension_id, text, weight, choices, sort_order) VALU
     1
 ),
 (
-    'q0000000-0000-0000-0006-000000000002',
+    'e0000000-0000-0000-0006-000000000002',
     'd0000000-0000-0000-0000-000000000006',
     'How do you monitor agent behavior for safety and correctness?',
     1.50,
@@ -369,7 +369,7 @@ INSERT INTO questions (id, dimension_id, text, weight, choices, sort_order) VALU
     2
 ),
 (
-    'q0000000-0000-0000-0006-000000000003',
+    'e0000000-0000-0000-0006-000000000003',
     'd0000000-0000-0000-0000-000000000006',
     'How do you measure the quality of agent contributions over time?',
     1.00,

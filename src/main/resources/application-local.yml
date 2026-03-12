@@ -1,8 +1,8 @@
 spring:
   datasource:
-    url: jdbc:postgresql://localhost:5432/amm
-    username: amm
-    password: amm
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5432/amm}
+    username: ${POSTGRES_USER:amm}
+    password: ${POSTGRES_PASSWORD:amm}
 
   flyway:
     enabled: true
